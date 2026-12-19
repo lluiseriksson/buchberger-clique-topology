@@ -1,0 +1,12 @@
+name = "BuchbergerClique"
+version = "0.1.0"
+defaultTargets = ["BuchbergerClique", "AuditAxioms"]
+
+[leanOptions]
+warningAsError = true
+
+[[lean_lib]]
+name = "BuchbergerClique"
+
+[[lean_lib]]
+name = "AuditAxioms"

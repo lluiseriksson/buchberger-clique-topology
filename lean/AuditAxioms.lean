@@ -1,0 +1,18 @@
+import BuchbergerClique
+
+#print axioms BuchbergerClique.pdiv_implies_div
+#print axioms BuchbergerClique.pdiv_irrefl
+#print axioms BuchbergerClique.fundamental_blocking_lemma
+#print axioms BuchbergerClique.two_var_bug_is_path
+#print axioms BuchbergerClique.artinian_antichain
+#print axioms BuchbergerClique.artinian_strongly_generic
+#print axioms BuchbergerClique.artinian_bug_iff
+#print axioms BuchbergerClique.nested_antichain
+#print axioms BuchbergerClique.nested_strongly_generic
+#print axioms BuchbergerClique.nested_bug_iff
+#print axioms BuchbergerClique.nested_outer_layer_blocked
+#print axioms BuchbergerClique.disjoint_sum_bug_left
+#print axioms BuchbergerClique.disjoint_sum_bug_cross
+#print axioms BuchbergerClique.altPrefix_full
+#print axioms BuchbergerClique.cross_polytope_euler_ne_one
+#print axioms BuchbergerClique.nested_euler_ne_one

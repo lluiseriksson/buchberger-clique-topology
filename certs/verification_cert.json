@@ -1,0 +1,478 @@
+{
+  "ast_audit": [
+    0,
+    0,
+    0
+  ],
+  "n2_path_checks": {
+    "grid": "{0..4}^2",
+    "antichains_verified": 250,
+    "all_paths": true
+  },
+  "exhaustive_small_graphs": {
+    "r5_total_graphs": 1024,
+    "r5_with_H_ge2_nonzero": 0,
+    "r5_connected_H1_zero_count": 556,
+    "r6_total_graphs": 32768,
+    "r6_with_H_ge3_nonzero": 0,
+    "r6_with_H2_nonzero": 15,
+    "r6_H2_nonzero_all_isomorphic_to_K222": true
+  },
+  "artinian_family": [
+    {
+      "n": 3,
+      "num_generators": 6,
+      "num_edges": 12,
+      "f_vector": [
+        6,
+        12,
+        8
+      ],
+      "euler_char": 2,
+      "bu_facets": 7,
+      "cl_facets": 8,
+      "reduced_betti_F2": [
+        0,
+        0,
+        1
+      ],
+      "reduced_betti_Q": [
+        0,
+        0,
+        1
+      ],
+      "bps_fails_at_m_all": true
+    },
+    {
+      "n": 4,
+      "num_generators": 8,
+      "num_edges": 24,
+      "f_vector": [
+        8,
+        24,
+        32,
+        16
+      ],
+      "euler_char": 0,
+      "bu_facets": 15,
+      "cl_facets": 16,
+      "reduced_betti_F2": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "reduced_betti_Q": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "bps_fails_at_m_all": true
+    },
+    {
+      "n": 5,
+      "num_generators": 10,
+      "num_edges": 40,
+      "f_vector": [
+        10,
+        40,
+        80,
+        80,
+        32
+      ],
+      "euler_char": 2,
+      "bu_facets": 31,
+      "cl_facets": 32,
+      "reduced_betti_F2": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "reduced_betti_Q": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "bps_fails_at_m_all": true
+    },
+    {
+      "n": 6,
+      "num_generators": 12,
+      "num_edges": 60,
+      "f_vector": [
+        12,
+        60,
+        160,
+        240,
+        192,
+        64
+      ],
+      "euler_char": 0,
+      "bu_facets": 63,
+      "cl_facets": 64,
+      "reduced_betti_F2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "n": 7,
+      "num_generators": 14,
+      "num_edges": 84,
+      "f_vector": [
+        14,
+        84,
+        280,
+        560,
+        672,
+        448,
+        128
+      ],
+      "euler_char": 2,
+      "bu_facets": 127,
+      "cl_facets": 128
+    }
+  ],
+  "nested_family": [
+    {
+      "n": 3,
+      "m": 1,
+      "num_generators": 6,
+      "num_edges": 12,
+      "f_vector": [
+        6,
+        12,
+        8
+      ],
+      "euler_char": 2,
+      "diff_cl_minus_bu_count": 1,
+      "reduced_betti_F2": [
+        0,
+        0,
+        1
+      ],
+      "reduced_betti_Q": [
+        0,
+        0,
+        1
+      ],
+      "bps_subcomplex_top_betti_at_Lt": [
+        1
+      ]
+    },
+    {
+      "n": 3,
+      "m": 2,
+      "num_generators": 9,
+      "num_edges": 21,
+      "f_vector": [
+        9,
+        21,
+        15
+      ],
+      "euler_char": 3,
+      "diff_cl_minus_bu_count": 2,
+      "reduced_betti_F2": [
+        0,
+        0,
+        2
+      ],
+      "reduced_betti_Q": [
+        0,
+        0,
+        2
+      ],
+      "bps_subcomplex_top_betti_at_Lt": [
+        2,
+        1
+      ]
+    },
+    {
+      "n": 3,
+      "m": 3,
+      "num_generators": 12,
+      "num_edges": 30,
+      "f_vector": [
+        12,
+        30,
+        22
+      ],
+      "euler_char": 4,
+      "diff_cl_minus_bu_count": 3,
+      "reduced_betti_F2": [
+        0,
+        0,
+        3
+      ],
+      "reduced_betti_Q": [
+        0,
+        0,
+        3
+      ],
+      "bps_subcomplex_top_betti_at_Lt": [
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "n": 3,
+      "m": 4,
+      "num_generators": 15,
+      "num_edges": 39,
+      "f_vector": [
+        15,
+        39,
+        29
+      ],
+      "euler_char": 5,
+      "diff_cl_minus_bu_count": 4,
+      "reduced_betti_F2": [
+        0,
+        0,
+        4
+      ],
+      "reduced_betti_Q": [
+        0,
+        0,
+        4
+      ],
+      "bps_subcomplex_top_betti_at_Lt": [
+        4,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "n": 3,
+      "m": 5,
+      "num_generators": 18,
+      "num_edges": 48,
+      "f_vector": [
+        18,
+        48,
+        36
+      ],
+      "euler_char": 6,
+      "diff_cl_minus_bu_count": 5,
+      "reduced_betti_F2": [
+        0,
+        0,
+        5
+      ],
+      "reduced_betti_Q": [
+        0,
+        0,
+        5
+      ],
+      "bps_subcomplex_top_betti_at_Lt": [
+        5,
+        4,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "n": 4,
+      "m": 1,
+      "num_generators": 8,
+      "num_edges": 24,
+      "f_vector": [
+        8,
+        24,
+        32,
+        16
+      ],
+      "euler_char": 0,
+      "diff_cl_minus_bu_count": 1,
+      "reduced_betti_F2": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "reduced_betti_Q": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "bps_subcomplex_top_betti_at_Lt": [
+        1
+      ]
+    },
+    {
+      "n": 4,
+      "m": 2,
+      "num_generators": 12,
+      "num_edges": 42,
+      "f_vector": [
+        12,
+        42,
+        60,
+        31
+      ],
+      "euler_char": -1,
+      "diff_cl_minus_bu_count": 2,
+      "reduced_betti_F2": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "reduced_betti_Q": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "bps_subcomplex_top_betti_at_Lt": [
+        2,
+        1
+      ]
+    },
+    {
+      "n": 4,
+      "m": 3,
+      "num_generators": 16,
+      "num_edges": 60,
+      "f_vector": [
+        16,
+        60,
+        88,
+        46
+      ],
+      "euler_char": -2,
+      "diff_cl_minus_bu_count": 3,
+      "reduced_betti_F2": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "reduced_betti_Q": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "bps_subcomplex_top_betti_at_Lt": [
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "n": 5,
+      "m": 1,
+      "num_generators": 10,
+      "num_edges": 40,
+      "f_vector": [
+        10,
+        40,
+        80,
+        80,
+        32
+      ],
+      "euler_char": 2,
+      "diff_cl_minus_bu_count": 1,
+      "reduced_betti_F2": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "reduced_betti_Q": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "bps_subcomplex_top_betti_at_Lt": [
+        1
+      ]
+    },
+    {
+      "n": 5,
+      "m": 2,
+      "num_generators": 15,
+      "num_edges": 70,
+      "f_vector": [
+        15,
+        70,
+        150,
+        155,
+        63
+      ],
+      "euler_char": 3,
+      "diff_cl_minus_bu_count": 2,
+      "reduced_betti_F2": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ]
+    }
+  ],
+  "join_and_extension_checks": [
+    {
+      "name": "I3_Art + I3_Art (disjoint vars, 6 vars)",
+      "num_generators": 12,
+      "f_vector": [
+        12,
+        60,
+        160,
+        240,
+        192,
+        64
+      ],
+      "euler_char": 0,
+      "reduced_betti_F2": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "I3_Art + (x3^2, x3*x4, x4^2) (disjoint vars, 5 vars)",
+      "num_generators": 9,
+      "f_vector": [
+        9,
+        32,
+        56,
+        48,
+        16
+      ],
+      "euler_char": 1,
+      "reduced_betti_Q": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "I_{3,2} extended to 5 variables",
+      "num_generators": 9,
+      "graph_identical": true
+    }
+  ]
+}
